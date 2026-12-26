@@ -1,0 +1,13 @@
+mode,group,attacks,detected,recall
+normalized,cmdi,434,434,1.0
+normalized,scanner,410,410,1.0
+normalized,sensitive,408,408,1.0
+normalized,sqli,399,389,0.9749
+normalized,traversal,440,440,1.0
+normalized,xss,414,414,1.0
+raw,cmdi,434,171,0.394
+raw,scanner,410,203,0.4951
+raw,sensitive,408,408,1.0
+raw,sqli,399,110,0.2757
+raw,traversal,440,274,0.6227
+raw,xss,414,253,0.6111

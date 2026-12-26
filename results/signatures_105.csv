@@ -1,0 +1,106 @@
+no,id,signature,group,severity
+1,SQLI-001,union select,sqli,high
+2,SQLI-002,union all select,sqli,high
+3,SQLI-003,' or '1'='1,sqli,high
+4,SQLI-004,' or 1=1,sqli,high
+5,SQLI-005,""" or ""1""=""1",sqli,high
+6,SQLI-006,or 1=1--,sqli,high
+7,SQLI-007,' and 1=1,sqli,high
+8,SQLI-008,' and 1=2,sqli,high
+9,SQLI-009,order by 1--,sqli,high
+10,SQLI-010,sleep(,sqli,high
+11,SQLI-011,benchmark(,sqli,high
+12,SQLI-012,waitfor delay,sqli,high
+13,SQLI-013,information_schema,sqli,high
+14,SQLI-014,@@version,sqli,high
+15,SQLI-015,load_file(,sqli,high
+16,SQLI-016,into outfile,sqli,high
+17,SQLI-017,xp_cmdshell,sqli,high
+18,SQLI-018,; drop table,sqli,high
+19,SQLI-019,group_concat(,sqli,high
+20,SQLI-020,concat(0x,sqli,high
+21,SQLI-021,char(,sqli,high
+22,SQLI-022,extractvalue(,sqli,high
+23,SQLI-023,updatexml(,sqli,high
+24,SQLI-024,pg_sleep(,sqli,high
+25,SQLI-025,sysobjects,sqli,high
+26,SQLI-026,'--,sqli,high
+27,SQLI-027,admin'--,sqli,high
+28,SQLI-028,' #,sqli,high
+29,XSS-001,<script,xss,high
+30,XSS-002,</script>,xss,high
+31,XSS-003,javascript:,xss,high
+32,XSS-004,onerror=,xss,high
+33,XSS-005,onload=,xss,high
+34,XSS-006,onmouseover=,xss,high
+35,XSS-007,<img src=,xss,high
+36,XSS-008,<svg,xss,high
+37,XSS-009,<iframe,xss,high
+38,XSS-010,document.cookie,xss,high
+39,XSS-011,alert(,xss,high
+40,XSS-012,prompt(,xss,high
+41,XSS-013,eval(,xss,high
+42,XSS-014,string.fromcharcode,xss,high
+43,XSS-015,<body onload,xss,high
+44,XSS-016,src=javascript,xss,high
+45,XSS-017,<object,xss,high
+46,XSS-018,<embed,xss,high
+47,TRAVERSAL-001,../,traversal,high
+48,TRAVERSAL-002,..\,traversal,high
+49,TRAVERSAL-003,/etc/passwd,traversal,high
+50,TRAVERSAL-004,/etc/shadow,traversal,high
+51,TRAVERSAL-005,c:\windows\win.ini,traversal,high
+52,TRAVERSAL-006,boot.ini,traversal,high
+53,TRAVERSAL-007,/proc/self/environ,traversal,high
+54,TRAVERSAL-008,file://,traversal,high
+55,TRAVERSAL-009,php://filter,traversal,high
+56,TRAVERSAL-010,php://input,traversal,high
+57,TRAVERSAL-011,expect://,traversal,high
+58,TRAVERSAL-012,data://text,traversal,high
+59,CMDI-001,;cat ,cmdi,critical
+60,CMDI-002,|cat ,cmdi,critical
+61,CMDI-003,; ls,cmdi,critical
+62,CMDI-004,|ls,cmdi,critical
+63,CMDI-005,&& whoami,cmdi,critical
+64,CMDI-006,; whoami,cmdi,critical
+65,CMDI-007,|id,cmdi,critical
+66,CMDI-008,`id`,cmdi,critical
+67,CMDI-009,$(id),cmdi,critical
+68,CMDI-010,/bin/sh,cmdi,critical
+69,CMDI-011,/bin/bash,cmdi,critical
+70,CMDI-012,nc -e,cmdi,critical
+71,CMDI-013,wget http,cmdi,critical
+72,CMDI-014,curl http,cmdi,critical
+73,CMDI-015,; uname,cmdi,critical
+74,CMDI-016,ping -c,cmdi,critical
+75,SCANNER-001,sqlmap,scanner,medium
+76,SCANNER-002,nikto,scanner,medium
+77,SCANNER-003,nmap,scanner,medium
+78,SCANNER-004,acunetix,scanner,medium
+79,SCANNER-005,masscan,scanner,medium
+80,SCANNER-006,dirbuster,scanner,medium
+81,SCANNER-007,wpscan,scanner,medium
+82,SCANNER-008,zgrab,scanner,medium
+83,SCANNER-009,nessus,scanner,medium
+84,SCANNER-010,openvas,scanner,medium
+85,SCANNER-011,gobuster,scanner,medium
+86,SCANNER-012,hydra,scanner,medium
+87,SENSITIVE-001,/.env,sensitive,medium
+88,SENSITIVE-002,/.git/,sensitive,medium
+89,SENSITIVE-003,/wp-config.php,sensitive,medium
+90,SENSITIVE-004,/phpmyadmin,sensitive,medium
+91,SENSITIVE-005,/server-status,sensitive,medium
+92,SENSITIVE-006,/.htaccess,sensitive,medium
+93,SENSITIVE-007,/web.config,sensitive,medium
+94,SENSITIVE-008,/backup.sql,sensitive,medium
+95,SENSITIVE-009,/config.php.bak,sensitive,medium
+96,SENSITIVE-010,/.ds_store,sensitive,medium
+97,SENSITIVE-011,/id_rsa,sensitive,medium
+98,SENSITIVE-012,/actuator/env,sensitive,medium
+99,SSH-001,failed password for,ssh,medium
+100,SSH-002,invalid user,ssh,medium
+101,SSH-003,possible break-in attempt,ssh,medium
+102,SSH-004,authentication failure,ssh,medium
+103,SSH-005,maximum authentication attempts exceeded,ssh,medium
+104,SSH-006,did not receive identification string,ssh,medium
+105,SSH-007,bad protocol version identification,ssh,medium

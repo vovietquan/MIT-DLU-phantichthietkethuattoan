@@ -1,0 +1,13 @@
+{'python': '3.13.18', 'implementation': 'CPython', 'platform': 'Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39', 'machine': 'x86_64', 'cpu_count': 4, 'pyahocorasick': '2.3.1', 'cpu': 'Intel(R) Xeon(R) Processor @ 2.10GHz', 'mem': '16473156 kB'}
+  -> /tmp/work/akmp/results/signatures_105.csv
+== E11
+E11 {'mode': 'normalized', 'requests': 61065, 'anomalous': 25065, 'TP': 3006, 'FP': 0, 'FN': 22059, 'TN': 36000, 'precision': 1.0, 'recall': 0.1199, 'F1': 0.2142, 'scan_s': 0.826, 'text_MB': 7.52}
+E11 {'mode': 'raw', 'requests': 61065, 'anomalous': 25065, 'TP': 186, 'FP': 0, 'FN': 24879, 'TN': 36000, 'precision': 1.0, 'recall': 0.0074, 'F1': 0.0147, 'scan_s': 0.831, 'text_MB': 7.81}
+  -> /tmp/work/akmp/results/e11_csic_detection.csv
+  -> /tmp/work/akmp/results/e11_csic_by_category.csv
+  -> /tmp/work/akmp/results/e11_csic_by_group.csv
+E11 {'algo': 'KMP', 'k': 105, 'text_MB': 7.52, 'time_s': 35.4249, 'matches': 5694, 'reps': 3}
+E11 {'algo': 'AC', 'k': 105, 'text_MB': 7.52, 'time_s': 0.7763, 'matches': 5694, 'reps': 5}
+E11 {'algo': 'AC-DFA', 'k': 105, 'text_MB': 7.52, 'time_s': 0.7076, 'matches': 5694, 'reps': 5}
+  -> /tmp/work/akmp/results/e11_csic_timing.csv
+   xong sau 116.6 s

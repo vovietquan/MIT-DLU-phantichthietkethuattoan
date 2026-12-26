@@ -1,0 +1,8 @@
+signature,lines
+failed password for,520
+authentication failure,507
+invalid user,365
+possible break-in attempt,85
+did not receive identification string,10
+__flagged_lines__,1352
+__total_lines__,2000

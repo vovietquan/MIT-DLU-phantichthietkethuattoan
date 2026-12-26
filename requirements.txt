@@ -1,0 +1,3 @@
+matplotlib>=3.8      # Biểu đồ của Chương 4
+scipy>=1.11          # Kiểm định Friedman và xếp hạng
+pyahocorasick>=2.0   # So khớp bằng C ở E00, E01, E02 và E11

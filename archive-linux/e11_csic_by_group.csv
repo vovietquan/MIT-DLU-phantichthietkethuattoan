@@ -1,0 +1,5 @@
+group,anomalous_lines_matched
+xss,1504
+sqli,1308
+traversal,194
+cmdi,194

@@ -1,0 +1,4 @@
+category,anomalous,detected,recall
+A_unseen_resource,5508,0,0.0
+B_unseen_param_name,7130,0,0.0
+C_param_value,12427,3006,0.2419

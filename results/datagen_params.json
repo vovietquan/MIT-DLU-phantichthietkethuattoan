@@ -1,0 +1,28 @@
+{
+  "lines": 50000,
+  "attack_ratio": 0.05,
+  "seed": 2026,
+  "variants": {
+    "plain": 0.4,
+    "urlenc": 0.2,
+    "double_urlenc": 0.1,
+    "mixed_case": 0.15,
+    "odd_space": 0.1,
+    "sql_comment": 0.05
+  },
+  "bait_prob": 0.02,
+  "bait_words": [
+    "select size",
+    "union jack flag",
+    "hydrangea",
+    "drop shipping",
+    "script writing book",
+    "onload adapter",
+    "alert bell",
+    "sleep(mask) set",
+    "cat food",
+    "ls cable"
+  ],
+  "scaled_patterns": "105 chữ ký gốc + mẫu ngẫu nhiên dài 5–16 ký tự (signatures.scaled_patterns, seed cố định)",
+  "corpus": "bench.corpus(n_bytes, attack_ratio, seed): log tổng hợp đã chuẩn hóa, lặp lại khi cần độ dài lớn"
+}

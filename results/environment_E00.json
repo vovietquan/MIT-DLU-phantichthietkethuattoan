@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14",
+  "implementation": "CPython",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "machine": "AMD64",
+  "cpu_count": 16,
+  "pyahocorasick": "2.3.1",
+  "cpu": "11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz",
+  "mem": "33554432 kB",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "numpy": "2.3.5",
+  "started": "2026-12-26T15:49:10.587005+07:00",
+  "command": [],
+  "units": "1 MB = 1000000 bytes (UTF-8)",
+  "source_files": {
+    "bench.py": "124baf8cf596aef899c839e0a18fee21a4cd40b4daa4fef29d1228da4891ba8c",
+    "csic_loader.py": "8ae64916935f2e46cdf70a66c6a9d8c7e25dc03e2f9331782221939574b91150",
+    "datagen.py": "a49ef1c4d61b1b368450afd8f74c0d637f520587ba91d8521067bbc4f8b679ce",
+    "evaluation.py": "ef36fccbeef0d4b336930ecea4fe1610bc928e31dda10d760231770041a50920",
+    "matchers.py": "50b2ffc9b002ffaa64c9303385455f82a5ffd5b4066600be686268b990b5a451",
+    "normalize.py": "5580b6cfad608f3240bbffbec62874597656fa0d2a1e1178945fbb466cf2838c",
+    "signatures.py": "1337e6890a139e736faf59a50e4f6b949acf0eedc829ff3d490bc5a63b6ffec7"
+  },
+  "experiment": "E00"
+}

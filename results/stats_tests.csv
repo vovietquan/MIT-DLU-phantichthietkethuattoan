@@ -1,0 +1,18 @@
+test,scope,algorithms,n_instances,statistic,p_value,p_holm,wins_first,median_ratio_first_over_second,significant_0.05
+Wilcoxon signed-rank,E01-E04,KMP vs AC,27,2.0,4.4703e-08,,1,45.915,True
+Wilcoxon signed-rank,E01-E04,AC vs AC-DFA,25,41.0,0.00055641,,21,0.912,True
+Friedman,E01-E04 (cấu hình có đủ thuật toán),"KMP, AC, AC-DFA",22,34.6364,3.01e-08,,,mean ranks: KMP=2.86; AC=1.09; AC-DFA=2.05,True
+post-hoc Wilcoxon (Holm),sau Friedman 3 thuật toán,KMP vs AC,22,2.0,1.4305e-06,4.2915e-06,1,48.055,True
+post-hoc Wilcoxon (Holm),sau Friedman 3 thuật toán,KMP vs AC-DFA,22,4.0,3.3379e-06,4.7684e-06,2,43.366,True
+post-hoc Wilcoxon (Holm),sau Friedman 3 thuật toán,AC vs AC-DFA,22,3.0,2.3842e-06,4.7684e-06,21,0.905,True
+Friedman,E01-E04 (cấu hình có đủ thuật toán),"KMP, AC, AC-DFA, pyahocorasick",17,45.4941,7.27e-10,,,mean ranks: KMP=3.82; AC=2.12; AC-DFA=3.06; pyahocorasick=1.00,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,KMP vs AC,17,2.0,4.5776e-05,0.00013733,1,45.915,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,KMP vs AC-DFA,17,4.0,0.00010681,0.00015259,2,41.426,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,KMP vs pyahocorasick,17,0.0,1.5259e-05,9.1553e-05,0,315.112,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,AC vs AC-DFA,17,3.0,7.6294e-05,0.00015259,16,0.909,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,AC vs pyahocorasick,17,0.0,1.5259e-05,9.1553e-05,0,7.218,True
+post-hoc Wilcoxon (Holm),sau Friedman 4 thuật toán,AC-DFA vs pyahocorasick,17,0.0,1.5259e-05,9.1553e-05,0,7.919,True
+Wilcoxon ghép cặp (Holm),E10 k=1;n_MB=0.5,KMP vs AC,15,0.0,6.1035e-05,0.00024414,15,0.5844,True
+Wilcoxon ghép cặp (Holm),E10 k=2;n_MB=0.5,KMP vs AC,15,0.0,6.1035e-05,0.00024414,0,1.2396,True
+Wilcoxon ghép cặp (Holm),E10 k=3;n_MB=0.5,KMP vs AC,15,0.0,6.1035e-05,0.00024414,0,1.7568,True
+Wilcoxon ghép cặp (Holm),E10 k=5;n_MB=0.5,KMP vs AC,15,0.0,6.1035e-05,0.00024414,0,2.786,True

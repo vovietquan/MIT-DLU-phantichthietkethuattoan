@@ -1,0 +1,11 @@
+test_e08 (__main__.TestPipeline.test_e08) ... ok
+test_e11 (__main__.TestPipeline.test_e11) ... ok
+test_labels (__main__.TestPipeline.test_labels) ... ok
+test_local_coordinates (__main__.TestPipeline.test_local_coordinates) ... ok
+test_normalization (__main__.TestPipeline.test_normalization) ... ok
+test_signed_rank (__main__.TestPipeline.test_signed_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 6.005s
+
+OK

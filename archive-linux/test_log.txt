@@ -1,0 +1,1 @@
+E00 PASS: 3005 bộ thử, 189446 lần khớp, KMP = AC = AC-DFA = ngây thơ

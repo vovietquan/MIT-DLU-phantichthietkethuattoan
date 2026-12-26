@@ -1,0 +1,169 @@
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+E00 PASS: 3005 bộ thử, 189446 lần khớp, KMP = AC = AC-DFA = ngây thơ
+{'python': '3.13.18', 'implementation': 'CPython', 'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39', 'machine': 'x86_64', 'cpu_count': 4, 'pyahocorasick': '2.3.1', 'cpu': 'Intel(R) Xeon(R) Processor @ 2.10GHz', 'mem': '16473200 kB'}
+  -> /tmp/work/akmp/results/signatures_105.csv
+== E00
+  -> /tmp/work/akmp/results/e00_correctness.csv
+   xong sau 13.6 s
+== E01
+E01 {'algo': 'KMP', 'n_MB': 0.25, 'k': 105, 'time_s': 1.4295, 'throughput_MBps': 0.175, 'matches': 134, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 0.25, 'k': 105, 'time_s': 0.0362, 'throughput_MBps': 6.897, 'matches': 134, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 0.25, 'k': 105, 'time_s': 0.0268, 'throughput_MBps': 9.32, 'matches': 134, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 0.5, 'k': 105, 'time_s': 2.8381, 'throughput_MBps': 0.176, 'matches': 285, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 0.5, 'k': 105, 'time_s': 0.0544, 'throughput_MBps': 9.185, 'matches': 285, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 0.5, 'k': 105, 'time_s': 0.0539, 'throughput_MBps': 9.274, 'matches': 285, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 1, 'k': 105, 'time_s': 5.7405, 'throughput_MBps': 0.174, 'matches': 606, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 1, 'k': 105, 'time_s': 0.1111, 'throughput_MBps': 9.001, 'matches': 606, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 1, 'k': 105, 'time_s': 0.1075, 'throughput_MBps': 9.298, 'matches': 606, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 2, 'k': 105, 'time_s': 12.1664, 'throughput_MBps': 0.164, 'matches': 1119, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 2, 'k': 105, 'time_s': 0.2437, 'throughput_MBps': 8.208, 'matches': 1119, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 2, 'k': 105, 'time_s': 0.296, 'throughput_MBps': 6.756, 'matches': 1119, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 4, 'k': 105, 'time_s': 28.5024, 'throughput_MBps': 0.14, 'matches': 2254, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 4, 'k': 105, 'time_s': 0.5476, 'throughput_MBps': 7.305, 'matches': 2254, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 4, 'k': 105, 'time_s': 0.6466, 'throughput_MBps': 6.186, 'matches': 2254, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 8, 'k': 105, 'time_s': 54.2375, 'throughput_MBps': 0.147, 'matches': 4463, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 8, 'k': 105, 'time_s': 1.0667, 'throughput_MBps': 7.5, 'matches': 4463, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 8, 'k': 105, 'time_s': 1.0339, 'throughput_MBps': 7.737, 'matches': 4463, 'reps': 5}
+  -> /tmp/work/akmp/results/e01_vary_n.csv
+   xong sau 338.4 s
+== E02
+E02 {'algo': 'KMP', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.003, 'time_s': 0.0303, 'matches': 4, 'reps': 3}
+E02 {'algo': 'AC', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.017, 'time_s': 0.0443, 'matches': 4, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.046, 'time_s': 0.0495, 'matches': 4, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.004, 'time_s': 0.0579, 'matches': 8, 'reps': 3}
+E02 {'algo': 'AC', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.022, 'time_s': 0.0475, 'matches': 8, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.05, 'time_s': 0.0478, 'matches': 8, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.004, 'time_s': 0.0859, 'matches': 8, 'reps': 3}
+E02 {'algo': 'AC', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.031, 'time_s': 0.0411, 'matches': 8, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.1, 'time_s': 0.0518, 'matches': 8, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.006, 'time_s': 0.1222, 'matches': 9, 'reps': 3}
+E02 {'algo': 'AC', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.034, 'time_s': 0.0416, 'matches': 9, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.146, 'time_s': 0.0474, 'matches': 9, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.011, 'time_s': 0.2772, 'matches': 15, 'reps': 3}
+E02 {'algo': 'AC', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.068, 'time_s': 0.0455, 'matches': 15, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.264, 'time_s': 0.0471, 'matches': 15, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 0.025, 'time_s': 0.7441, 'matches': 34, 'reps': 3}
+E02 {'algo': 'AC', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 0.148, 'time_s': 0.05, 'matches': 34, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 1.935, 'time_s': 0.0557, 'matches': 34, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 0.056, 'time_s': 1.3932, 'matches': 182, 'reps': 3}
+E02 {'algo': 'AC', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 0.266, 'time_s': 0.0771, 'matches': 182, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 4.277, 'time_s': 0.0721, 'matches': 182, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 0.106, 'time_s': 2.8858, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 0.967, 'time_s': 0.0669, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 7.013, 'time_s': 0.0667, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 0.219, 'time_s': 8.4921, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 1.542, 'time_s': 0.0652, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 17.219, 'time_s': 0.0592, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 0.676, 'time_s': 16.3354, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 5.265, 'time_s': 0.0952, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 38.159, 'time_s': 0.0608, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 0.869, 'time_s': 32.3431, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 6.919, 'time_s': 0.0997, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 134.367, 'time_s': 0.0954, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 2000, 'm_total': 20846, 'n_MB': 0.5, 'build_ms': 27.644, 'time_s': 0.11, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 2000, 'm_total': 20846, 'n_MB': 0.5, 'build_ms': 240.135, 'time_s': 0.0589, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 5000, 'm_total': 52253, 'n_MB': 0.5, 'build_ms': 46.471, 'time_s': 0.1109, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 5000, 'm_total': 52253, 'n_MB': 0.5, 'build_ms': 560.231, 'time_s': 0.103, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 10000, 'm_total': 104895, 'n_MB': 0.5, 'build_ms': 156.512, 'time_s': 0.1293, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 10000, 'm_total': 104895, 'n_MB': 0.5, 'build_ms': 1325.435, 'time_s': 0.1015, 'matches': 285, 'reps': 5}
+  -> /tmp/work/akmp/results/e02_vary_k.csv
+   xong sau 205.0 s
+== E03
+E03 {'algo': 'KMP', 'pattern_len': 4, 'k': 100, 'build_ms': 0.476, 'time_s': 3.7599, 'matches': 89094, 'states': '', 'build_peak_KB': 9.0}
+E03 {'algo': 'AC', 'pattern_len': 4, 'k': 100, 'build_ms': 0.996, 'time_s': 0.0885, 'matches': 89094, 'states': 322, 'build_peak_KB': 48.8}
+E03 {'algo': 'KMP', 'pattern_len': 8, 'k': 100, 'build_ms': 0.291, 'time_s': 3.1205, 'matches': 62165, 'states': '', 'build_peak_KB': 9.4}
+E03 {'algo': 'AC', 'pattern_len': 8, 'k': 100, 'build_ms': 3.713, 'time_s': 0.1325, 'matches': 62165, 'states': 707, 'build_peak_KB': 141.0}
+E03 {'algo': 'KMP', 'pattern_len': 16, 'k': 100, 'build_ms': 0.583, 'time_s': 3.2451, 'matches': 25243, 'states': '', 'build_peak_KB': 15.6}
+E03 {'algo': 'AC', 'pattern_len': 16, 'k': 100, 'build_ms': 5.571, 'time_s': 0.081, 'matches': 25243, 'states': 1447, 'build_peak_KB': 319.9}
+E03 {'algo': 'KMP', 'pattern_len': 32, 'k': 100, 'build_ms': 0.491, 'time_s': 3.3713, 'matches': 9904, 'states': '', 'build_peak_KB': 28.1}
+E03 {'algo': 'AC', 'pattern_len': 32, 'k': 100, 'build_ms': 11.129, 'time_s': 0.1045, 'matches': 9904, 'states': 2930, 'build_peak_KB': 678.9}
+E03 {'algo': 'KMP', 'pattern_len': 64, 'k': 100, 'build_ms': 0.921, 'time_s': 3.4167, 'matches': 9470, 'states': '', 'build_peak_KB': 53.1}
+E03 {'algo': 'AC', 'pattern_len': 64, 'k': 100, 'build_ms': 32.036, 'time_s': 0.1065, 'matches': 9470, 'states': 6219, 'build_peak_KB': 1465.5}
+  -> /tmp/work/akmp/results/e03_pattern_len.csv
+   xong sau 53.5 s
+== E04
+E04 {'algo': 'KMP', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 6.2909}
+E04 {'algo': 'AC', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 0.1493}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 0.1245}
+E04 {'algo': 'KMP', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 6.3474}
+E04 {'algo': 'AC', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 0.1105}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 0.1104}
+E04 {'algo': 'KMP', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 6.2488}
+E04 {'algo': 'AC', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 0.1643}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 0.1607}
+E04 {'algo': 'KMP', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 7.0452}
+E04 {'algo': 'AC', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 0.1257}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 0.1073}
+E04 {'algo': 'KMP', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 6.4986}
+E04 {'algo': 'AC', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 0.1288}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 0.1618}
+  -> /tmp/work/akmp/results/e04_match_density.csv
+   xong sau 107.2 s
+== E05
+E05 {'algo': 'KMP', 'k': 105, 'm_total': 1059, 'states': '', 'alphabet': '', 'cells': 1059, 'build_ms': 0.42, 'build_peak_MB': 0.012, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 105, 'm_total': 1059, 'states': 935, 'alphabet': '', 'cells': 3739, 'build_ms': 2.84, 'build_peak_MB': 0.199, 'scan_0.5MB_s': 0.0605}
+E05 {'algo': 'AC-DFA', 'k': 105, 'm_total': 1059, 'states': 935, 'alphabet': 51, 'cells': 50490, 'build_ms': 112.49, 'build_peak_MB': 0.399, 'scan_0.5MB_s': 0.063}
+E05 {'algo': 'KMP', 'k': 1000, 'm_total': 10339, 'states': '', 'alphabet': '', 'cells': 10339, 'build_ms': 3.24, 'build_peak_MB': 0.151, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 1000, 'm_total': 10339, 'states': 9169, 'alphabet': '', 'cells': 36675, 'build_ms': 39.72, 'build_peak_MB': 2.159, 'scan_0.5MB_s': 0.0743}
+E05 {'algo': 'AC-DFA', 'k': 1000, 'm_total': 10339, 'states': 9169, 'alphabet': 58, 'cells': 559309, 'build_ms': 1551.54, 'build_peak_MB': 4.363, 'scan_0.5MB_s': 0.0929}
+E05 {'algo': 'KMP', 'k': 5000, 'm_total': 52253, 'states': '', 'alphabet': '', 'cells': 52253, 'build_ms': 19.75, 'build_peak_MB': 0.776, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 5000, 'm_total': 52253, 'states': 44210, 'alphabet': '', 'cells': 176839, 'build_ms': 225.24, 'build_peak_MB': 10.6, 'scan_0.5MB_s': 0.1132}
+E05 {'algo': 'AC-DFA', 'k': 5000, 'm_total': 52253, 'states': 44210, 'alphabet': 58, 'cells': 2696810, 'build_ms': 8735.82, 'build_peak_MB': 21.223, 'scan_0.5MB_s': 0.1041}
+E05 {'algo': 'KMP', 'k': 10000, 'm_total': 104895, 'states': '', 'alphabet': '', 'cells': 104895, 'build_ms': 39.53, 'build_peak_MB': 1.56, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 10000, 'm_total': 104895, 'states': 86740, 'alphabet': '', 'cells': 346959, 'build_ms': 471.64, 'build_peak_MB': 20.567, 'scan_0.5MB_s': 0.1097}
+E05 {'algo': 'AC-DFA', 'k': 10000, 'm_total': 104895, 'states': 86740, 'alphabet': 58, 'cells': 5291140, 'build_ms': 18452.7, 'build_peak_MB': 41.357, 'scan_0.5MB_s': 0.0596}
+E05 {'algo': 'KMP', 'k': 20000, 'm_total': 210037, 'states': '', 'alphabet': '', 'cells': 210037, 'build_ms': 55.12, 'build_peak_MB': 3.129, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 20000, 'm_total': 210037, 'states': 170607, 'alphabet': '', 'cells': 682427, 'build_ms': 1033.43, 'build_peak_MB': 40.708, 'scan_0.5MB_s': 0.0975}
+E05 {'algo': 'AC-DFA', 'k': 20000, 'm_total': 210037, 'states': 170607, 'alphabet': 58, 'cells': 10407027, 'build_ms': 32757.59, 'build_peak_MB': 81.619, 'scan_0.5MB_s': 0.0596}
+  -> /tmp/work/akmp/results/e05_build_memory.csv
+   xong sau 197.7 s
+== E09
+E09 {'algo': 'KMP', 'attack_ratio': 0.05, 'n_MB': 2, 'k': 105, 'z': 1128, 'lines': 12136, 'core_s': 11.8515, 'sort_s': 0.0002, 'map_s': 0.0002, 'total_s': 11.8519, 'post_share_pct': 0.0}
+E09 {'algo': 'AC', 'attack_ratio': 0.05, 'n_MB': 2, 'k': 105, 'z': 1128, 'lines': 12136, 'core_s': 0.2566, 'sort_s': 0.0, 'map_s': 0.0002, 'total_s': 0.2568, 'post_share_pct': 0.1}
+E09 {'algo': 'KMP', 'attack_ratio': 1.0, 'n_MB': 2, 'k': 105, 'z': 20834, 'lines': 11751, 'core_s': 12.6602, 'sort_s': 0.0023, 'map_s': 0.0041, 'total_s': 12.6666, 'post_share_pct': 0.05}
+E09 {'algo': 'AC', 'attack_ratio': 1.0, 'n_MB': 2, 'k': 105, 'z': 20834, 'lines': 11751, 'core_s': 0.2465, 'sort_s': 0.0004, 'map_s': 0.0034, 'total_s': 0.2503, 'post_share_pct': 1.51}
+  -> /tmp/work/akmp/results/e09_cost_breakdown.csv
+   xong sau 77.2 s
+== E10
+E10 {'algo': 'KMP', 'k': 1, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.02406, 'min_s': 0.02362, 'max_s': 0.02718}
+E10 {'algo': 'AC', 'k': 1, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.03671, 'min_s': 0.03607, 'max_s': 0.05526}
+E10 {'algo': 'KMP', 'k': 2, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.05874, 'min_s': 0.04796, 'max_s': 0.08359}
+E10 {'algo': 'AC', 'k': 2, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04785, 'min_s': 0.03703, 'max_s': 0.06538}
+E10 {'algo': 'KMP', 'k': 3, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.07862, 'min_s': 0.07241, 'max_s': 0.11921}
+E10 {'algo': 'AC', 'k': 3, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04077, 'min_s': 0.03778, 'max_s': 0.06581}
+E10 {'algo': 'KMP', 'k': 5, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.14392, 'min_s': 0.12166, 'max_s': 0.1969}
+E10 {'algo': 'AC', 'k': 5, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04508, 'min_s': 0.04139, 'max_s': 0.06746}
+  -> /tmp/work/akmp/results/e10_small_k.csv
+   xong sau 7.6 s
+== E08
+E08 {'mode': 'normalized', 'lines': 50000, 'attacks': 2505, 'TP': 2495, 'FP': 163, 'FN': 10, 'TN': 47332, 'precision': 0.9387, 'recall': 0.996, 'F1': 0.9665, 'scan_s': 1.034}
+E08 {'mode': 'raw', 'lines': 50000, 'attacks': 2505, 'TP': 1419, 'FP': 76, 'FN': 1086, 'TN': 47419, 'precision': 0.9492, 'recall': 0.5665, 'F1': 0.7095, 'scan_s': 0.947}
+  -> /tmp/work/akmp/results/e08_detection_summary.csv
+  -> /tmp/work/akmp/results/e08_recall_by_group.csv
+  -> /tmp/work/akmp/results/e08_recall_by_variant.csv
+  -> /tmp/work/akmp/results/e08_false_positive_signatures.csv
+  -> /tmp/work/akmp/results/e08_openssh_loghub.csv
+   xong sau 3.4 s
+{'test': 'Wilcoxon signed-rank', 'scope': 'E01-E04', 'algorithms': 'KMP vs AC', 'n_instances': 27, 'statistic': 2.0, 'p_value': '4.47e-08', 'p_holm': '', 'wins_first': 1, 'median_ratio_first_over_second': 42.136, 'significant_0.05': True}
+{'test': 'Wilcoxon signed-rank', 'scope': 'E01-E04', 'algorithms': 'AC vs AC-DFA', 'n_instances': 25, 'statistic': 127.0, 'p_value': '0.353', 'p_holm': '', 'wins_first': 9, 'median_ratio_first_over_second': 1.022, 'significant_0.05': False}
+{'test': 'Friedman', 'scope': 'E01-E04 (cấu hình có đủ thuật toán)', 'algorithms': 'KMP, AC, AC-DFA', 'n_instances': 22, 'statistic': 27.6364, 'p_value': '9.97e-07', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 'mean ranks: KMP=2.91; AC=1.64; AC-DFA=1.45', 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 3 thuật toán', 'algorithms': 'KMP vs AC', 'n_instances': 22, 'statistic': 2.0, 'p_value': '1.43e-06', 'p_holm': '4.29e-06', 'wins_first': 1, 'median_ratio_first_over_second': 46.53, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 3 thuật toán', 'algorithms': 'KMP vs AC-DFA', 'n_instances': 22, 'statistic': 2.0, 'p_value': '1.43e-06', 'p_holm': '4.29e-06', 'wins_first': 1, 'median_ratio_first_over_second': 43.673, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 3 thuật toán', 'algorithms': 'AC vs AC-DFA', 'n_instances': 22, 'statistic': 118.0, 'p_value': '0.799', 'p_holm': '0.799', 'wins_first': 9, 'median_ratio_first_over_second': 1.006, 'significant_0.05': False}
+{'test': 'Friedman', 'scope': 'E01-E04 (cấu hình có đủ thuật toán)', 'algorithms': 'KMP, AC, AC-DFA, pyahocorasick', 'n_instances': 17, 'statistic': 42.5294, 'p_value': '3.1e-09', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 'mean ranks: KMP=3.88; AC=2.59; AC-DFA=2.53; pyahocorasick=1.00', 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'KMP vs AC', 'n_instances': 17, 'statistic': 2.0, 'p_value': '4.58e-05', 'p_holm': '0.000183', 'wins_first': 1, 'median_ratio_first_over_second': 43.136, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'KMP vs AC-DFA', 'n_instances': 17, 'statistic': 2.0, 'p_value': '4.58e-05', 'p_holm': '0.000183', 'wins_first': 1, 'median_ratio_first_over_second': 43.265, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'KMP vs pyahocorasick', 'n_instances': 17, 'statistic': 0.0, 'p_value': '1.53e-05', 'p_holm': '9.16e-05', 'wins_first': 0, 'median_ratio_first_over_second': 298.767, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'AC vs AC-DFA', 'n_instances': 17, 'statistic': 74.0, 'p_value': '0.927', 'p_holm': '0.927', 'wins_first': 8, 'median_ratio_first_over_second': 1.003, 'significant_0.05': False}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'AC vs pyahocorasick', 'n_instances': 17, 'statistic': 0.0, 'p_value': '0.000292', 'p_holm': '0.000585', 'wins_first': 0, 'median_ratio_first_over_second': 8.363, 'significant_0.05': True}
+{'test': 'post-hoc Wilcoxon (Holm)', 'scope': 'sau Friedman 4 thuật toán', 'algorithms': 'AC-DFA vs pyahocorasick', 'n_instances': 17, 'statistic': 0.0, 'p_value': '1.53e-05', 'p_holm': '9.16e-05', 'wins_first': 0, 'median_ratio_first_over_second': 6.872, 'significant_0.05': True}
+{'test': 'Wilcoxon rank-sum', 'scope': 'E10 k=1;n_MB=0.5', 'algorithms': 'KMP vs AC', 'n_instances': '15+15 lần đo', 'statistic': -4.6663, 'p_value': '3.07e-06', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 0.655, 'significant_0.05': True}
+{'test': 'Wilcoxon rank-sum', 'scope': 'E10 k=2;n_MB=0.5', 'algorithms': 'KMP vs AC', 'n_instances': '15+15 lần đo', 'statistic': 2.1361, 'p_value': '0.0327', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 1.228, 'significant_0.05': True}
+{'test': 'Wilcoxon rank-sum', 'scope': 'E10 k=3;n_MB=0.5', 'algorithms': 'KMP vs AC', 'n_instances': '15+15 lần đo', 'statistic': 4.6663, 'p_value': '3.07e-06', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 1.928, 'significant_0.05': True}
+{'test': 'Wilcoxon rank-sum', 'scope': 'E10 k=5;n_MB=0.5', 'algorithms': 'KMP vs AC', 'n_instances': '15+15 lần đo', 'statistic': 4.6663, 'p_value': '3.07e-06', 'p_holm': '', 'wins_first': '', 'median_ratio_first_over_second': 3.193, 'significant_0.05': True}
+-> fig_e01_vary_n.png
+-> fig_e02_vary_k.png
+-> fig_e05_build_memory.png
+-> fig_e08_recall_variant.png
+Xong. Kết quả trong results/, biểu đồ trong figures/.
+EXIT 0

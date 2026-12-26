@@ -1,0 +1,158 @@
+{'python': '3.12.14', 'implementation': 'CPython', 'platform': 'Windows-11-10.0.26100-SP0', 'machine': 'AMD64', 'cpu_count': 16, 'pyahocorasick': '2.3.1', 'cpu': '11th Gen Intel(R) Core(TM) i7-11700 @ 2.50GHz', 'mem': '33554432 kB', 'scipy': '1.18.1', 'matplotlib': '3.11.2', 'numpy': '2.3.5', 'started': '2026-12-26T15:49:10.587005+07:00', 'command': [], 'units': '1 MB = 1000000 bytes (UTF-8)', 'source_files': {'bench.py': '124baf8cf596aef899c839e0a18fee21a4cd40b4daa4fef29d1228da4891ba8c', 'csic_loader.py': '8ae64916935f2e46cdf70a66c6a9d8c7e25dc03e2f9331782221939574b91150', 'datagen.py': 'a49ef1c4d61b1b368450afd8f74c0d637f520587ba91d8521067bbc4f8b679ce', 'evaluation.py': 'ef36fccbeef0d4b336930ecea4fe1610bc928e31dda10d760231770041a50920', 'matchers.py': '50b2ffc9b002ffaa64c9303385455f82a5ffd5b4066600be686268b990b5a451', 'normalize.py': '5580b6cfad608f3240bbffbec62874597656fa0d2a1e1178945fbb466cf2838c', 'signatures.py': '1337e6890a139e736faf59a50e4f6b949acf0eedc829ff3d490bc5a63b6ffec7'}}
+  -> signatures_105.csv
+== E00
+  -> e00_correctness.csv
+   xong sau 12.0 s
+== E01
+E01 {'algo': 'KMP', 'n_MB': 0.25, 'k': 105, 'time_s': 1.2331, 'throughput_MBps': 0.203, 'matches': 134, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 0.25, 'k': 105, 'time_s': 0.0242, 'throughput_MBps': 10.35, 'matches': 134, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 0.25, 'k': 105, 'time_s': 0.0271, 'throughput_MBps': 9.21, 'matches': 134, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 0.5, 'k': 105, 'time_s': 2.4837, 'throughput_MBps': 0.201, 'matches': 285, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 0.5, 'k': 105, 'time_s': 0.0575, 'throughput_MBps': 8.7, 'matches': 285, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 0.5, 'k': 105, 'time_s': 0.06, 'throughput_MBps': 8.34, 'matches': 285, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 1, 'k': 105, 'time_s': 5.0898, 'throughput_MBps': 0.196, 'matches': 606, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 1, 'k': 105, 'time_s': 0.0995, 'throughput_MBps': 10.055, 'matches': 606, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 1, 'k': 105, 'time_s': 0.1094, 'throughput_MBps': 9.143, 'matches': 606, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 2, 'k': 105, 'time_s': 9.8293, 'throughput_MBps': 0.203, 'matches': 1119, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 2, 'k': 105, 'time_s': 0.1989, 'throughput_MBps': 10.056, 'matches': 1119, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 2, 'k': 105, 'time_s': 0.2149, 'throughput_MBps': 9.306, 'matches': 1119, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 4, 'k': 105, 'time_s': 19.8349, 'throughput_MBps': 0.202, 'matches': 2254, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 4, 'k': 105, 'time_s': 0.4032, 'throughput_MBps': 9.921, 'matches': 2254, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 4, 'k': 105, 'time_s': 0.4421, 'throughput_MBps': 9.047, 'matches': 2254, 'reps': 5}
+E01 {'algo': 'KMP', 'n_MB': 8, 'k': 105, 'time_s': 39.6616, 'throughput_MBps': 0.202, 'matches': 4463, 'reps': 3}
+E01 {'algo': 'AC', 'n_MB': 8, 'k': 105, 'time_s': 0.8638, 'throughput_MBps': 9.261, 'matches': 4463, 'reps': 5}
+E01 {'algo': 'AC-DFA', 'n_MB': 8, 'k': 105, 'time_s': 1.0569, 'throughput_MBps': 7.569, 'matches': 4463, 'reps': 5}
+  -> e01_vary_n.csv
+   xong sau 256.4 s
+== E02
+E02 {'algo': 'KMP', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.003, 'time_s': 0.0237, 'matches': 4, 'reps': 3}
+E02 {'algo': 'AC', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.019, 'time_s': 0.0411, 'matches': 4, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 1, 'm_total': 12, 'n_MB': 0.5, 'build_ms': 0.026, 'time_s': 0.0618, 'matches': 4, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.003, 'time_s': 0.0472, 'matches': 8, 'reps': 3}
+E02 {'algo': 'AC', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.012, 'time_s': 0.0363, 'matches': 8, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 2, 'm_total': 28, 'n_MB': 0.5, 'build_ms': 0.061, 'time_s': 0.0503, 'matches': 8, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.004, 'time_s': 0.0671, 'matches': 8, 'reps': 3}
+E02 {'algo': 'AC', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.057, 'time_s': 0.0414, 'matches': 8, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 3, 'm_total': 39, 'n_MB': 0.5, 'build_ms': 0.314, 'time_s': 0.0514, 'matches': 8, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.007, 'time_s': 0.1147, 'matches': 9, 'reps': 3}
+E02 {'algo': 'AC', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.098, 'time_s': 0.0426, 'matches': 9, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 5, 'm_total': 58, 'n_MB': 0.5, 'build_ms': 0.312, 'time_s': 0.0516, 'matches': 9, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.008, 'time_s': 0.2262, 'matches': 15, 'reps': 3}
+E02 {'algo': 'AC', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.038, 'time_s': 0.0426, 'matches': 15, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 10, 'm_total': 102, 'n_MB': 0.5, 'build_ms': 0.525, 'time_s': 0.0497, 'matches': 15, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 0.018, 'time_s': 0.59, 'matches': 34, 'reps': 3}
+E02 {'algo': 'AC', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 0.11, 'time_s': 0.0475, 'matches': 34, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 25, 'm_total': 266, 'n_MB': 0.5, 'build_ms': 1.418, 'time_s': 0.0517, 'matches': 34, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 0.044, 'time_s': 1.1559, 'matches': 182, 'reps': 3}
+E02 {'algo': 'AC', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 0.247, 'time_s': 0.0479, 'matches': 182, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 50, 'm_total': 473, 'n_MB': 0.5, 'build_ms': 3.028, 'time_s': 0.0517, 'matches': 182, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 0.085, 'time_s': 2.4654, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 0.503, 'time_s': 0.0504, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 105, 'm_total': 1059, 'n_MB': 0.5, 'build_ms': 6.897, 'time_s': 0.0561, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 0.21, 'time_s': 5.9555, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 3.052, 'time_s': 0.0583, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 250, 'm_total': 2508, 'n_MB': 0.5, 'build_ms': 17.73, 'time_s': 0.0614, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 0.333, 'time_s': 11.804, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 2.616, 'time_s': 0.0602, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 500, 'm_total': 5143, 'n_MB': 0.5, 'build_ms': 39.678, 'time_s': 0.0606, 'matches': 285, 'reps': 5}
+E02 {'algo': 'KMP', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 0.722, 'time_s': 23.2365, 'matches': 285, 'reps': 3}
+E02 {'algo': 'AC', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 5.134, 'time_s': 0.0636, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 1000, 'm_total': 10339, 'n_MB': 0.5, 'build_ms': 76.027, 'time_s': 0.061, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 2000, 'm_total': 20846, 'n_MB': 0.5, 'build_ms': 12.429, 'time_s': 0.0642, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 2000, 'm_total': 20846, 'n_MB': 0.5, 'build_ms': 154.006, 'time_s': 0.0617, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 5000, 'm_total': 52253, 'n_MB': 0.5, 'build_ms': 36.217, 'time_s': 0.07, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 5000, 'm_total': 52253, 'n_MB': 0.5, 'build_ms': 407.732, 'time_s': 0.061, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC', 'k': 10000, 'm_total': 104895, 'n_MB': 0.5, 'build_ms': 96.395, 'time_s': 0.0728, 'matches': 285, 'reps': 5}
+E02 {'algo': 'AC-DFA', 'k': 10000, 'm_total': 104895, 'n_MB': 0.5, 'build_ms': 856.11, 'time_s': 0.059, 'matches': 285, 'reps': 5}
+  -> e02_vary_k.csv
+   xong sau 151.0 s
+== E03
+E03 {'algo': 'KMP', 'pattern_len': 4, 'k': 100, 'build_ms': 0.232, 'time_s': 2.4175, 'matches': 89094, 'states': '', 'build_peak_KB': 6.4}
+E03 {'algo': 'AC', 'pattern_len': 4, 'k': 100, 'build_ms': 0.76, 'time_s': 0.0745, 'matches': 89094, 'states': 322, 'build_peak_KB': 62.6}
+E03 {'algo': 'KMP', 'pattern_len': 8, 'k': 100, 'build_ms': 0.236, 'time_s': 2.4482, 'matches': 62165, 'states': '', 'build_peak_KB': 9.3}
+E03 {'algo': 'AC', 'pattern_len': 8, 'k': 100, 'build_ms': 1.604, 'time_s': 0.0667, 'matches': 62165, 'states': 707, 'build_peak_KB': 141.0}
+E03 {'algo': 'KMP', 'pattern_len': 16, 'k': 100, 'build_ms': 0.231, 'time_s': 2.439, 'matches': 25243, 'states': '', 'build_peak_KB': 15.6}
+E03 {'algo': 'AC', 'pattern_len': 16, 'k': 100, 'build_ms': 3.06, 'time_s': 0.06, 'matches': 25243, 'states': 1447, 'build_peak_KB': 320.0}
+E03 {'algo': 'KMP', 'pattern_len': 32, 'k': 100, 'build_ms': 0.672, 'time_s': 2.5019, 'matches': 9904, 'states': '', 'build_peak_KB': 28.1}
+E03 {'algo': 'AC', 'pattern_len': 32, 'k': 100, 'build_ms': 7.257, 'time_s': 0.0561, 'matches': 9904, 'states': 2930, 'build_peak_KB': 679.0}
+E03 {'algo': 'KMP', 'pattern_len': 64, 'k': 100, 'build_ms': 0.438, 'time_s': 2.5297, 'matches': 9470, 'states': '', 'build_peak_KB': 53.1}
+E03 {'algo': 'AC', 'pattern_len': 64, 'k': 100, 'build_ms': 26.294, 'time_s': 0.0565, 'matches': 9470, 'states': 6219, 'build_peak_KB': 1465.5}
+  -> e03_pattern_len.csv
+  -> e03_fixed_z.csv
+   xong sau 73.1 s
+== E04
+E04 {'algo': 'KMP', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 4.9168}
+E04 {'algo': 'AC', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 0.1015}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.0, 'n_MB': 1, 'matches_z': 22, 'time_s': 0.1143}
+E04 {'algo': 'KMP', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 4.9217}
+E04 {'algo': 'AC', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 0.1014}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.05, 'n_MB': 1, 'matches_z': 540, 'time_s': 0.1083}
+E04 {'algo': 'KMP', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 4.8668}
+E04 {'algo': 'AC', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 0.1003}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.2, 'n_MB': 1, 'matches_z': 2181, 'time_s': 0.1113}
+E04 {'algo': 'KMP', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 5.2771}
+E04 {'algo': 'AC', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 0.1146}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 0.5, 'n_MB': 1, 'matches_z': 5301, 'time_s': 0.1183}
+E04 {'algo': 'KMP', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 4.9618}
+E04 {'algo': 'AC', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 0.1041}
+E04 {'algo': 'AC-DFA', 'attack_ratio': 1.0, 'n_MB': 1, 'matches_z': 10346, 'time_s': 0.1177}
+  -> e04_match_density.csv
+   xong sau 85.0 s
+== E05
+E05 {'algo': 'KMP', 'k': 105, 'm_total': 1059, 'states': '', 'alphabet': '', 'cells': 1059, 'build_ms': 0.2, 'build_peak_MB': 0.012, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 105, 'm_total': 1059, 'states': 935, 'alphabet': '', 'cells': 3739, 'build_ms': 3.75, 'build_peak_MB': 0.199, 'scan_0.5MB_s': 0.0498}
+E05 {'algo': 'AC-DFA', 'k': 105, 'm_total': 1059, 'states': 935, 'alphabet': 51, 'cells': 50490, 'build_ms': 71.35, 'build_peak_MB': 0.399, 'scan_0.5MB_s': 0.0557}
+E05 {'algo': 'KMP', 'k': 1000, 'm_total': 10339, 'states': '', 'alphabet': '', 'cells': 10339, 'build_ms': 1.84, 'build_peak_MB': 0.151, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 1000, 'm_total': 10339, 'states': 9169, 'alphabet': '', 'cells': 36675, 'build_ms': 22.88, 'build_peak_MB': 2.159, 'scan_0.5MB_s': 0.0606}
+E05 {'algo': 'AC-DFA', 'k': 1000, 'm_total': 10339, 'states': 9169, 'alphabet': 58, 'cells': 559309, 'build_ms': 1040.98, 'build_peak_MB': 4.363, 'scan_0.5MB_s': 0.0589}
+E05 {'algo': 'KMP', 'k': 5000, 'm_total': 52253, 'states': '', 'alphabet': '', 'cells': 52253, 'build_ms': 10.05, 'build_peak_MB': 0.776, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 5000, 'm_total': 52253, 'states': 44210, 'alphabet': '', 'cells': 176839, 'build_ms': 129.69, 'build_peak_MB': 10.614, 'scan_0.5MB_s': 0.0709}
+E05 {'algo': 'AC-DFA', 'k': 5000, 'm_total': 52253, 'states': 44210, 'alphabet': 58, 'cells': 2696810, 'build_ms': 5335.07, 'build_peak_MB': 21.223, 'scan_0.5MB_s': 0.0589}
+E05 {'algo': 'KMP', 'k': 10000, 'm_total': 104895, 'states': '', 'alphabet': '', 'cells': 104895, 'build_ms': 21.8, 'build_peak_MB': 1.56, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 10000, 'm_total': 104895, 'states': 86740, 'alphabet': '', 'cells': 346959, 'build_ms': 283.25, 'build_peak_MB': 20.581, 'scan_0.5MB_s': 0.0686}
+E05 {'algo': 'AC-DFA', 'k': 10000, 'm_total': 104895, 'states': 86740, 'alphabet': 58, 'cells': 5291140, 'build_ms': 10656.02, 'build_peak_MB': 41.357, 'scan_0.5MB_s': 0.059}
+E05 {'algo': 'KMP', 'k': 20000, 'm_total': 210037, 'states': '', 'alphabet': '', 'cells': 210037, 'build_ms': 43.42, 'build_peak_MB': 3.129, 'scan_0.5MB_s': ''}
+E05 {'algo': 'AC', 'k': 20000, 'm_total': 210037, 'states': 170607, 'alphabet': '', 'cells': 682427, 'build_ms': 593.24, 'build_peak_MB': 40.708, 'scan_0.5MB_s': 0.0786}
+E05 {'algo': 'AC-DFA', 'k': 20000, 'm_total': 210037, 'states': 170607, 'alphabet': 58, 'cells': 10407027, 'build_ms': 21287.55, 'build_peak_MB': 81.619, 'scan_0.5MB_s': 0.0707}
+  -> e05_build_memory.csv
+   xong sau 121.3 s
+== E09
+E09 {'algo': 'KMP', 'attack_ratio': 0.05, 'n_MB': 2, 'k': 105, 'z': 1128, 'lines': 12136, 'core_s': 11.5863, 'sort_s': 0.0001, 'map_s': 0.0002, 'total_s': 11.5866, 'post_share_pct': 0.0}
+E09 {'algo': 'AC', 'attack_ratio': 0.05, 'n_MB': 2, 'k': 105, 'z': 1128, 'lines': 12136, 'core_s': 0.2426, 'sort_s': 0.0, 'map_s': 0.0002, 'total_s': 0.2428, 'post_share_pct': 0.09}
+E09 {'algo': 'KMP', 'attack_ratio': 1.0, 'n_MB': 2, 'k': 105, 'z': 20834, 'lines': 11751, 'core_s': 11.1674, 'sort_s': 0.0021, 'map_s': 0.0034, 'total_s': 11.1729, 'post_share_pct': 0.05}
+E09 {'algo': 'AC', 'attack_ratio': 1.0, 'n_MB': 2, 'k': 105, 'z': 20834, 'lines': 11751, 'core_s': 0.2381, 'sort_s': 0.0006, 'map_s': 0.0033, 'total_s': 0.242, 'post_share_pct': 1.61}
+  -> e09_cost_breakdown.csv
+   xong sau 70.5 s
+== E10
+E10 {'algo': 'KMP', 'k': 1, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.02422, 'min_s': 0.02204, 'max_s': 0.03782}
+E10 {'algo': 'AC', 'k': 1, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04144, 'min_s': 0.03583, 'max_s': 0.05907}
+E10 {'algo': 'KMP', 'k': 2, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.0476, 'min_s': 0.04427, 'max_s': 0.05471}
+E10 {'algo': 'AC', 'k': 2, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.0384, 'min_s': 0.03524, 'max_s': 0.04493}
+E10 {'algo': 'KMP', 'k': 3, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.07253, 'min_s': 0.06613, 'max_s': 0.09841}
+E10 {'algo': 'AC', 'k': 3, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04129, 'min_s': 0.03757, 'max_s': 0.05466}
+E10 {'algo': 'KMP', 'k': 5, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.12947, 'min_s': 0.11237, 'max_s': 0.15282}
+E10 {'algo': 'AC', 'k': 5, 'n_MB': 0.5, 'reps': 15, 'median_s': 0.04647, 'min_s': 0.04052, 'max_s': 0.05937}
+  -> e10_small_k.csv
+  -> e10_pairs.csv
+   xong sau 41.1 s
+== E08
+E08 {'mode': 'normalized', 'lines': 50000, 'attacks': 2505, 'TP': 2495, 'FP': 163, 'FN': 10, 'TN': 47332, 'precision': 0.9387, 'recall': 0.996, 'F1': 0.9665, 'scan_s': 0.95}
+E08 {'mode': 'raw', 'lines': 50000, 'attacks': 2505, 'TP': 1419, 'FP': 76, 'FN': 1086, 'TN': 47419, 'precision': 0.9492, 'recall': 0.5665, 'F1': 0.7095, 'scan_s': 0.946}
+  -> e08_detection_summary.csv
+  -> e08_recall_by_group.csv
+  -> e08_group_mismatches.csv
+  -> e08_recall_by_variant.csv
+  -> e08_false_positive_signatures.csv
+  -> e08_openssh_loghub.csv
+   xong sau 10.6 s
+== E11
+E11 {'mode': 'normalized', 'requests': 61065, 'anomalous': 25065, 'TP': 3006, 'FP': 0, 'FN': 22059, 'TN': 36000, 'precision': 1.0, 'recall': 0.1199, 'F1': 0.2142, 'scan_s': 0.905, 'text_MB': 7.56}
+E11 {'mode': 'raw', 'requests': 61065, 'anomalous': 25065, 'TP': 186, 'FP': 0, 'FN': 24879, 'TN': 36000, 'precision': 1.0, 'recall': 0.0074, 'F1': 0.0147, 'scan_s': 0.953, 'text_MB': 7.81}
+  -> e11_csic_detection.csv
+  -> e11_csic_by_category.csv
+  -> e11_csic_by_group.csv
+E11 {'algo': 'KMP', 'k': 105, 'text_MB': 7.56, 'time_s': 44.2788, 'matches': 5694, 'reps': 3}
+E11 {'algo': 'AC', 'k': 105, 'text_MB': 7.56, 'time_s': 0.9025, 'matches': 5694, 'reps': 5}
+E11 {'algo': 'AC-DFA', 'k': 105, 'text_MB': 7.56, 'time_s': 1.0335, 'matches': 5694, 'reps': 5}
+  -> e11_csic_timing.csv
+   xong sau 156.3 s

@@ -1,0 +1,15 @@
+steps ok
+✓ Mọi thuật toán trả về đúng cùng một tập kết quả (vị trí kết thúc, chỉ số mẫu) – như kiểm thử tính đúng E00.  Có 43 lần khớp trên 22/500 dòng.
+E08 • AC • 50.000 dòng • Trung vị 5 lần quét sau chuẩn hóa: 841,57 ms
+cmdi: 434/434 có cảnh báo, 391 đúng nhóm (90,09%).
+Recall 56,65% → 99,60%     F1 70,95% → 96,65%
+✓ Hai ma trận trùng báo cáo.
+E11 • AC • 61.065 dòng • Trung vị 5 lần quét sau chuẩn hóa: 844,97 ms
+Recall 0,74% → 11,99%     F1 1,47% → 21,42%
+✓ Hai ma trận trùng báo cáo.
+E01 6 KMP/AC từ 51,1× đến 54,5×
+E02 6 KMP/AC từ 0,7× đến 1,9×
+E10 8 Trung vị AC thấp hơn lần đầu tại k = 2 trong các mức đã thử. Xem p Holm ở cột ghi chú.
+E04 3 KMP/AC từ 50,3× đến 50,3×
+E05 3 k = 105  •  Tỉ số bộ nhớ đỉnh AC-DFA/AC = 2,01
+ALL TABS OK

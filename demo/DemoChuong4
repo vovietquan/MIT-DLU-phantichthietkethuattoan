@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+R="$(cd "$(dirname "$0")/../Resources" && pwd)"
+case "$(uname -m)" in
+  arm64) PY="$R/py-aarch64/bin/python3.12" ;;
+  x86_64) PY="$R/py-x86_64/bin/python3.12" ;;
+  *) echo "Unsupported architecture" >&2; exit 1 ;;
+esac
+exec "$PY" -E -s -B "$R/app/demo_chuong4.py" "$@"

@@ -1,0 +1,13 @@
+mode,variant,attacks,detected,recall
+normalized,double_urlenc,153,153,1.0
+normalized,mixed_case,247,247,1.0
+normalized,odd_space,158,158,1.0
+normalized,plain,761,761,1.0
+normalized,sql_comment,19,9,0.4737
+normalized,urlenc,349,349,1.0
+raw,double_urlenc,153,3,0.0196
+raw,mixed_case,247,44,0.1781
+raw,odd_space,158,120,0.7595
+raw,plain,761,615,0.8081
+raw,sql_comment,19,7,0.3684
+raw,urlenc,349,19,0.0544

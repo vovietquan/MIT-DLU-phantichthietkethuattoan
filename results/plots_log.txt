@@ -1,0 +1,4 @@
+-> fig_e01_vary_n.png
+-> fig_e02_vary_k.png
+-> fig_e05_build_memory.png
+-> fig_e08_recall_variant.png
